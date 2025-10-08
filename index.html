@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HSFB — Empowering Communities</title>
+  <meta name="description" content="Human Services Foundation Board (HSFB) — empowering communities through education, health and community programs." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --navy:#0A2540; --green:#2E7D32; --gold:#FFD700; --bg:#F5F7FA; --text:#222;
+      font-family: Inter, system-ui, Arial, sans-serif;
+    }
+    *{box-sizing:border-box}
+    body{ margin:0; color:var(--text); background:var(--bg); line-height:1.5; -webkit-font-smoothing:antialiased }
+    .container{ max-width:1100px; margin:0 auto; padding:24px; }
+    nav{ background:#fff; box-shadow:0 2px 10px rgba(10,37,64,0.06); padding:12px 0; position:sticky; top:0; z-index:30 }
+    .nav-inner{ display:flex; align-items:center; justify-content:space-between; max-width:1100px; margin:0 auto; padding:0 24px; }
+    .brand { display:flex; gap:12px; align-items:center; }
+    .logo{ width:46px; height:46px; border-radius:999px; background:var(--navy); display:flex; align-items:center; justify-content:center; color:white; font-weight:700; font-size:16px; }
+    .nav-links a{ margin-left:12px; text-decoration:none; color:var(--navy); font-weight:600; }
+    .cta-donate{ background:var(--green); color:white; padding:8px 12px; border-radius:8px; text-decoration:none; font-weight:700; }
+    .hero{ background-image: url('https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s='); background-size:cover; background-position:center; color:white; }
+    .hero .overlay{ background:linear-gradient(rgba(10,37,64,0.72), rgba(10,37,64,0.52)); padding:80px 24px; }
+    .hero h1{ font-size:44px; margin:0 0 12px; line-height:1.02; }
+    .hero p{ max-width:760px; margin:0 0 18px; color:#eaf6ef; font-size:18px; }
+    .btn{ display:inline-block; padding:12px 18px; border-radius:8px; text-decoration:none; font-weight:700; }
+    .btn-gold{ background:var(--gold); color:var(--navy); }
+    .btn-white{ background:white; color:var(--navy); }
+    section{ padding:40px 0; }
+    .grid-4{ display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:18px; }
+    .card{ background:#fff; border-radius:10px; overflow:hidden; box-shadow:0 8px 26px rgba(10,37,64,0.06); }
+    .card img{ width:100%; height:180px; object-fit:cover; display:block; }
+    .card .pad{ padding:16px; }
+    .impact-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px; }
+    footer{ background:#fff; padding:22px 0; border-top:1px solid #eee; margin-top:24px; }
+    .muted{ color:#6b6b6b; font-size:14px }
+    @media(max-width:720px){ .hero h1{ font-size:28px; } .hero{ background-position:top; } .hero p{ font-size:15px } }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="nav-inner">
+      <div class="brand">
+        <div class="logo">HS</div>
+        <div>
+          <div style="font-weight:700;color:var(--navy)">Human Services Foundation Board</div>
+          <div class="muted" style="font-size:12px">hsfb.com</div>
+        </div>
+      </div>
+      <div style="display:flex;align-items:center;gap:12px">
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <a class="cta-donate" href="mailto:info@hsfb.com">Donate</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="overlay">
+      <div class="container">
+        <h1>Empowering Communities, Transforming Lives</h1>
+        <p>HSFB funds and partners with local leaders to deliver education, healthcare and infrastructure that lasts. We partner for impact — measurable outcomes, local leadership, and transparency.</p>
+        <p>
+          <a class="btn btn-gold" href="#programs">Our Programs</a>
+          <a class="btn btn-white" href="#getinvolved" style="margin-left:12px">Get Involved</a>
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Mission -->
+    <section>
+      <div style="display:flex; gap:20px; align-items:center; flex-wrap:wrap">
+        <div style="flex:1;min-width:260px">
+          <h2 style="color:var(--navy); margin-top:0">Our Mission</h2>
+          <p style="color:#444">We support vulnerable communities through targeted funding for education, healthcare and community-led infrastructure. We prioritize transparency, partnership, and measurable outcomes.</p>
+          <ul>
+            <li>Support scalable education initiatives</li>
+            <li>Improve access to essential healthcare</li>
+            <li>Fund community-led infrastructure projects</li>
+          </ul>
+        </div>
+        <div style="flex:1; min-width:260px;">
+          <img src="https://images.unsplash.com/photo-1520975912122-0e72e2dbb7a3?q=80&w=900&auto=format&fit=crop&ixlib=rb-4.0.3&s=" alt="Community meeting" style="width:100%; border-radius:10px; box-shadow:0 8px 20px rgba(10,37,64,0.06)">
+        </div>
+      </div>
+    </section>
+
+    <!-- Programs -->
+    <section id="programs">
+      <h2 style="color:var(--navy)">Programs & Initiatives</h2>
+      <div class="grid-4" style="margin-top:16px">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=" alt="Education">
+          <div class="pad"><h3>Education Support</h3><p class="muted">Scholarships, teacher training, and community learning centers.</p></div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1580281657521-7f3c5a2f3be7?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=" alt="Healthcare">
+          <div class="pad"><h3>Healthcare Access</h3><p class="muted">Clinics, mobile health units and mental wellness programs.</p></div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1509599852076-7f4e9d1aee21?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=" alt="Community">
+          <div class="pad"><h3>Community Development</h3><p class="muted">Water, sanitation, livelihoods and infrastructure led by locals.</p></div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=" alt="Youth">
+          <div class="pad"><h3>Youth Empowerment</h3><p class="muted">Skills training, mentorship and small-business support.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Impact Stories -->
+    <section>
+      <h2 style="color:var(--navy); margin-bottom:12px">Impact Stories</h2>
+      <div class="impact-grid">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1514996937319-344454492b37?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=" alt="Families supported">
+          <div class="pad"><strong>5,000+ families supported</strong><div class="muted" style="margin-top:6px">Through community grants in 2024.</div></div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1509099836639-18ba16095a0d?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=" alt="Scholarships">
+          <div class="pad"><strong>1,200 scholarships awarded</strong><div class="muted" style="margin-top:6px">Supporting secondary and tertiary education.</div></div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1506702315536-dd8b83e2dcf9?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=" alt="Water projects">
+          <div class="pad"><strong>Water projects in 20+ villages</strong><div class="muted" style="margin-top:6px">Clean water access delivered through local partnerships.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Get Involved -->
+    <section id="getinvolved" style="text-align:center; margin-top:28px;">
+      <div style="background:var(--navy); color:white; padding:28px; border-radius:10px">
+        <h2 style="margin:0 0 8px">Get Involved</h2>
+        <p style="margin:0 0 12px">Volunteer, partner or donate — your support transforms lives.</p>
+        <div style="display:inline-flex; gap:10px; flex-wrap:wrap; justify-content:center">
+          <a class="btn btn-gold" href="mailto:info@hsfb.com">Donate</a>
+          <a class="btn btn-white" href="mailto:info@hsfb.com">Volunteer</a>
+          <a class="btn" style="background:var(--green); color:white; border-radius:8px; padding:12px 18px; font-weight:700" href="mailto:info@hsfb.com">Partner</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap;">
+      <div style="display:flex; gap:12px; align-items:center;">
+        <div class="logo" style="width:48px;height:48px">HS</div>
+        <div>
+          <div style="font-weight:700;color:var(--navy)">Human Services Foundation Board</div>
+          <div class="muted" style="font-size:13px">hsfb.com</div>
+        </div>
+      </div>
+      <div class="muted">Contact: info@hsfb.com · +234 800 000 0000 · Abuja, Nigeria</div>
+    </div>
+  </footer>
+
+</body>
+</html>
